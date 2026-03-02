@@ -6,5 +6,5 @@ export default function App() {
     return <View>
         <Text>Hello World</Text>
         <Hello/>
-    </View>
+    </View>;
 }
